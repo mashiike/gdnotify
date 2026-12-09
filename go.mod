@@ -3,6 +3,7 @@ module github.com/mashiike/gdnotify
 go 1.26.0
 
 require (
+	cel.dev/cel-go v0.33.4
 	github.com/Songmu/flextime v0.1.0
 	github.com/alecthomas/kong v1.17.0
 	github.com/aws/aws-lambda-go v1.55.0
@@ -17,7 +18,6 @@ require (
 	github.com/fujiwara/ridge v0.13.1
 	github.com/goccy/go-yaml v1.19.2
 	github.com/gofrs/flock v0.13.2
-	github.com/google/cel-go v0.29.0
 	github.com/google/uuid v1.6.0
 	github.com/gorilla/mux v1.8.1
 	github.com/mashiike/gcreds4aws v0.1.4
