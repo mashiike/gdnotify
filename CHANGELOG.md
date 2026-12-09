@@ -1,5 +1,17 @@
 # Changelog
 
+## [v0.7.4](https://github.com/mashiike/gdnotify/compare/v0.7.3...v0.7.4) - 2026-12-09
+
+- chore(deps): bump reviewdog/action-misspell from 1.30.3 to 1.31.1 by @dependabot[bot] in https://github.com/mashiike/gdnotify/pull/362
+- chore(deps): bump reviewdog/action-actionlint from 1.80.6 to 1.84.1 by @dependabot[bot] in https://github.com/mashiike/gdnotify/pull/363
+- chore(deps): bump actions/setup-go from 7.0.0 to 7.1.0 by @dependabot[bot] in https://github.com/mashiike/gdnotify/pull/365
+- chore(deps): bump Songmu/tagpr from 1.21.4 to 1.22.0 by @dependabot[bot] in https://github.com/mashiike/gdnotify/pull/364
+- chore(deps): bump the aws-sdk-go-v2 group with 6 updates by @dependabot[bot] in https://github.com/mashiike/gdnotify/pull/358
+- chore(deps): bump github.com/gofrs/flock from 0.13.0 to 0.13.2 by @dependabot[bot] in https://github.com/mashiike/gdnotify/pull/360
+- chore(deps): bump github.com/alecthomas/kong from 1.16.1 to 1.17.0 by @dependabot[bot] in https://github.com/mashiike/gdnotify/pull/361
+- chore(deps): migrate cel-go to cel.dev/cel-go v0.33.4 by @mashiike in https://github.com/mashiike/gdnotify/pull/367
+- chore(deps): bump github.com/aws/smithy-go from 1.28.11 to 1.28.13 by @dependabot[bot] in https://github.com/mashiike/gdnotify/pull/359
+
 ## [v0.7.3](https://github.com/mashiike/gdnotify/compare/v0.7.2...v0.7.3) - 2026-11-26
 
 - chore(deps): bump reviewdog/action-actionlint from 1.71.0 to 1.73.2 by @dependabot[bot] in https://github.com/mashiike/gdnotify/pull/326
