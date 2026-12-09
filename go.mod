@@ -12,7 +12,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/eventbridge v1.55.13
 	github.com/aws/aws-sdk-go-v2/service/lambda v1.118.2
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.116.2
-	github.com/aws/smithy-go v1.28.11
+	github.com/aws/smithy-go v1.28.13
 	github.com/fatih/color v1.19.0
 	github.com/fujiwara/ridge v0.13.1
 	github.com/goccy/go-yaml v1.19.2
