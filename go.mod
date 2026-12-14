@@ -23,7 +23,7 @@ require (
 	github.com/mashiike/gcreds4aws v0.1.4
 	github.com/mashiike/slogutils v0.4.0
 	github.com/najeira/randstr v0.1.1
-	github.com/olekukonko/tablewriter v1.1.4
+	github.com/olekukonko/tablewriter v1.1.5
 	github.com/sebdah/goldie/v2 v2.8.0
 	github.com/shogo82148/go-retry v1.3.1
 	github.com/stretchr/testify v1.12.1
